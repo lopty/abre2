@@ -1,6 +1,8 @@
 const dld='https://dubailand.gov.ae/en/';
 const det='https://www.dubaidet.gov.ae/en/';
+import israCenceGuides from './isra-cence-guides.json' with {type:'json'};
 export default [
+ ...israCenceGuides,
  {slug:'buying-off-plan',title:'Buying off-plan in Dubai, step by step',category:'BUYING',intro:'Start with the project records and your cash-flow plan. A sales presentation is only one part of the decision.',sections:[
  ['Set your brief','Write down the purpose of the purchase, the people who will use the home and when you expect to need it. A home for your family may need different features from one intended for tenants.','Set a total commitment you can fund. Include instalments before handover, transaction costs and a cash reserve. Do not assume you can resell the home before the next payment falls due.'],
  ['Identify the project','Ask for the registered project name, developer details and exact location. Compare those records with the booking documents rather than relying on a marketing name alone.','Use Dubai Land Department channels to check the project and relevant escrow details. If a name or payment instruction differs across documents, resolve the discrepancy before transferring funds.'],
